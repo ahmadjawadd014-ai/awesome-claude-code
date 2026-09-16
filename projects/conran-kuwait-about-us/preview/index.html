@@ -179,6 +179,17 @@
     margin: 0 auto 16px;
   }
 
+  /* A section with no eyebrow still opens with the oak rule, so the vertical
+     rhythm holds across the page. */
+  .col > h2:first-child::before {
+    content: "";
+    display: block;
+    width: 34px;
+    height: 2px;
+    background: var(--oak);
+    margin: 0 auto 26px;
+  }
+
   h1, h2 {
     font-family: var(--display);
     font-weight: 600;
@@ -385,7 +396,6 @@
 
   <!-- Design consultation -------------------------------------------------- -->
   <section class="col">
-    <p class="eyebrow">In store, with our team</p>
     <h2>Design consultation</h2>
     <p>
       Choosing furniture for a room is easier with someone who knows the pieces. Our team at
