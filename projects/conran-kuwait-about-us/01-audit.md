@@ -130,10 +130,12 @@ From press (secondary, verify before publishing): opened 16 November 2023; 627 m
 halls; custom oak storefront; identity by Sascha Lobe / Pentagram; brands include Knoll, Vitra,
 Artemide, Glas Italia; own designs include Iris Lounge Chair, Arbor Sofa, Flow Table Lamp.
 
-**Not verified — do not publish without confirmation:** store opening hours, the franchise
-operator's name, whether in-store interior design or trade service is offered, Arabic-speaking
-support staffing, and which of the two 1920 x 1080 Kuwait interiors is which (their filenames do
-not distinguish them; check visually in Shopify Files).
+**Confirmed by the client, 16 Sep 2026:** opening hours 10am–10pm (days assumed daily);
+customer team answers in Arabic and English; in-store design consultation is offered; image slots
+1–3 as supplied; Sir Terence's portrait restored at the end of the page.
+
+**Still not verified — do not publish without confirmation:** the franchise operator's name, and
+whether a separate trade / professional programme exists alongside the consumer consultation.
 
 Artemide appeared in press coverage of the opening but is **not** on the shopfront decal, so the
 rewrite names only Knoll, Vitra and Glas Italia.

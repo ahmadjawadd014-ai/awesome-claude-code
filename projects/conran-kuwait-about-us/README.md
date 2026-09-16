@@ -19,6 +19,10 @@ benchmarked against Arcadia and Tanagra.
 | `templates/page.about-us.json` | Drop-in Shopify template, schema-validated |
 | `preview/index.html` | Visual redesign, published as an artifact |
 
+Page order: Kuwait storefront → the store → what we carry → design consultation → buying here →
+Sir Terence. It opens in Kuwait and closes in London, which is the whole positioning in one
+sentence.
+
 The preview references the store photography on `cdn.shopify.com`. Opened locally or served from
 the theme it shows the real images; inside the published artifact the CDN is blocked by the
 sandbox's content policy, so each slot falls back to a labelled frame naming the asset that goes
@@ -38,7 +42,8 @@ Nothing here has been pushed to the live store. To deploy:
 2. Replace `templates/page.about-us.json` on the duplicate with the file here.
 3. Set the page title to `About The Conran Shop Kuwait` and the SEO fields from `03-copy-deck.md`.
    Keep the `about-us` handle — the URL has three years of equity.
-4. Preview, resolve the `[CONFIRM]` items in the copy deck, then publish.
+4. Preview, resolve the one `[OPEN]` item in the copy deck — the design consultation still has
+   no booking destination — then publish.
 
 The template was checked against `sections/cms-text-block.liquid`: one `h1`, four CTAs that
 render, and every `button_style`, `width` and `title_type` a valid schema option.

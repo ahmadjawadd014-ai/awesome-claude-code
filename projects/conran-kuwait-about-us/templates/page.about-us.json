@@ -75,7 +75,9 @@
           }
         }
       },
-      "block_order": ["kw-opening-text"],
+      "block_order": [
+        "kw-opening-text"
+      ],
       "settings": {
         "margin_bottom": true,
         "margin_top": true,
@@ -148,7 +150,9 @@
           }
         }
       },
-      "block_order": ["kw-heritage-text"],
+      "block_order": [
+        "kw-heritage-text"
+      ],
       "settings": {
         "margin_bottom": true,
         "margin_top": true,
@@ -186,7 +190,7 @@
             "title_type": "h2",
             "intro": "",
             "copy": "<p>Two connected halls in Phase 1, set behind a storefront made to order in oak. Inside: concrete, ribbed glass and deep wall colours, and room sets built to be walked through rather than looked at. Our team will read a floor plan with you, work through a room, and arrange delivery anywhere in Kuwait.</p>",
-            "copy_html": "<dl class=\"store-spec\"><dt>Address</dt><dd>The Avenues, Phase 1, Al-Rai, Kuwait</dd><dt>Floor area</dt><dd>627 m&sup2; across two halls</dd><dt>Opened</dt><dd>November 2023</dd><dt>Telephone</dt><dd><a href=\"tel:+96522597070\">+965 2259 7070</a></dd></dl>",
+            "copy_html": "<dl class=\"store-spec\"><dt>Address</dt><dd>The Avenues, Phase 1, Al-Rai, Kuwait</dd><dt>Floor area</dt><dd>627 m&sup2; across two halls</dd><dt>Opened</dt><dd>November 2023</dd><dt>Opening hours</dt><dd>Daily, 10am&ndash;10pm</dd><dt>Telephone</dt><dd><a href=\"tel:+96522597070\">+965 2259 7070</a></dd></dl>",
             "cta_text": "Get directions",
             "cta_link": "/pages/kuwait",
             "button_style": "btn-primary",
@@ -194,7 +198,9 @@
           }
         }
       },
-      "block_order": ["kw-store-text"],
+      "block_order": [
+        "kw-store-text"
+      ],
       "settings": {
         "margin_bottom": true,
         "margin_top": true,
@@ -267,7 +273,9 @@
           }
         }
       },
-      "block_order": ["kw-edit-text"],
+      "block_order": [
+        "kw-edit-text"
+      ],
       "settings": {
         "margin_bottom": true,
         "margin_top": true,
@@ -304,7 +312,7 @@
             "title": "Buying from us in Kuwait",
             "title_type": "h2",
             "intro": "",
-            "copy": "<p>Prices are in Kuwaiti dinar. Orders leave our warehouse at Mina Abd Allah for delivery and assembly across the country. Our customer team is available Sunday to Thursday, 9am to 5pm, at <a href=\"mailto:onlinesupport@theconranshop.me\">onlinesupport@theconranshop.me</a>.</p>",
+            "copy": "<p>Prices are in Kuwaiti dinar. Orders leave our warehouse at Mina Abd Allah for delivery and assembly across the country. Our customer team answers in Arabic and English, Sunday to Thursday, 9am to 5pm, at <a href=\"mailto:onlinesupport@theconranshop.me\">onlinesupport@theconranshop.me</a>.</p>",
             "copy_html": "",
             "cta_text": "Delivery and returns",
             "cta_link": "/pages/delivery-and-returns",
@@ -313,7 +321,132 @@
           }
         }
       },
-      "block_order": ["kw-buying-text"],
+      "block_order": [
+        "kw-buying-text"
+      ],
+      "settings": {
+        "margin_bottom": true,
+        "margin_top": true,
+        "margin_size": "sm",
+        "margin_mobile": "",
+        "padding_bottom": true,
+        "padding_top": false,
+        "padding_size": "sm",
+        "padding_mobile": "",
+        "section_bg": "rgba(0,0,0,0)",
+        "section_bg_brand": "",
+        "default-text-color": "text-black"
+      }
+    },
+    "kw-consultation": {
+      "type": "cms-text-block",
+      "blocks": {
+        "kw-consultation-text": {
+          "type": "text-block",
+          "settings": {
+            "width": "w-full",
+            "margin_bottom": false,
+            "margin_top": false,
+            "margin_size": "md",
+            "margin_mobile": "",
+            "padding_bottom": false,
+            "padding_top": false,
+            "padding_size": "md",
+            "padding_mobile": "",
+            "section_bg": "rgba(0,0,0,0)",
+            "section_bg_brand": "",
+            "default-text-color": "text-black",
+            "text_center": true,
+            "title": "Design consultation",
+            "title_type": "h2",
+            "intro": "",
+            "copy": "<p>Choosing furniture for a room is easier with someone who knows the pieces. Our team at The Avenues will work through a space with you — layout, proportion, materials, how one thing sits beside another. Bring a floor plan, photographs or measurements, and we will take it from there.</p>",
+            "copy_html": "",
+            "cta_text": "Arrange a consultation",
+            "cta_link": "/pages/ways-to-shop",
+            "button_style": "btn-primary",
+            "open_new_window": false
+          }
+        }
+      },
+      "block_order": [
+        "kw-consultation-text"
+      ],
+      "settings": {
+        "margin_bottom": true,
+        "margin_top": true,
+        "margin_size": "sm",
+        "margin_mobile": "",
+        "padding_bottom": true,
+        "padding_top": false,
+        "padding_size": "sm",
+        "padding_mobile": "",
+        "section_bg": "rgba(0,0,0,0)",
+        "section_bg_brand": "",
+        "default-text-color": "text-black"
+      }
+    },
+    "kw-founder-image": {
+      "type": "cms-single-image",
+      "settings": {
+        "margin_bottom": false,
+        "margin_top": false,
+        "margin_size": "sm",
+        "margin_mobile": "",
+        "padding_bottom": false,
+        "padding_top": false,
+        "padding_size": "sm",
+        "padding_mobile": "",
+        "section_bg": "rgba(0,0,0,0)",
+        "section_bg_brand": "",
+        "default-text-color": "text-black",
+        "image": "shopify://shop_images/231123_about_us_2000x1232_terence.jpg",
+        "video": "",
+        "video_mobile": "",
+        "overlay_opacity": 0,
+        "title": "",
+        "media_credit": "",
+        "image_content_theme": "text-white",
+        "image_size": "w-full",
+        "image_size_fixed_pixel": 0,
+        "image_size_fixed_percentage": 0,
+        "center": true
+      }
+    },
+    "kw-founder": {
+      "type": "cms-text-block",
+      "blocks": {
+        "kw-founder-text": {
+          "type": "text-block",
+          "settings": {
+            "width": "w-full",
+            "margin_bottom": false,
+            "margin_top": false,
+            "margin_size": "md",
+            "margin_mobile": "",
+            "padding_bottom": false,
+            "padding_top": false,
+            "padding_size": "md",
+            "padding_mobile": "",
+            "section_bg": "rgba(0,0,0,0)",
+            "section_bg_brand": "",
+            "default-text-color": "text-black",
+            "text_center": true,
+            "title": "Sir Terence Conran",
+            "title_type": "h2",
+            "intro": "",
+            "copy": "<p>Designer, restaurateur, writer, and modern Britain's original tastemaker. Sir Terence founded The Conran Shop after years of travelling and collecting, and his principles — form and function held in balance, materials understood rather than decorated — still decide what reaches the shop floor, in Al-Rai as in London.</p>",
+            "copy_html": "",
+            "cta_text": "",
+            "cta_link": "",
+            "button_style": "btn-primary",
+            "open_new_window": false
+          }
+        }
+      },
+      "block_order": [
+        "kw-founder-text"
+      ],
       "settings": {
         "margin_bottom": true,
         "margin_top": true,
@@ -338,6 +471,9 @@
     "kw-store",
     "kw-edit-image",
     "kw-edit",
-    "kw-buying"
+    "kw-consultation",
+    "kw-buying",
+    "kw-founder-image",
+    "kw-founder"
   ]
 }

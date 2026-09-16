@@ -40,9 +40,9 @@ Kuwait and Saudi. Carries Christofle, Baccarat, Bernardaud. Runs the Muse loyalt
 | Heritage claim | **London, 1973, Sir Terence** | 1999 retailer | Chalhoub, 1955 |
 | Own-design authorship | **Yes — in-house London studio** | No (multi-brand) | No (multi-brand) |
 | Regional scarcity | **Only Conran Shop in the Middle East** | Kuwait only | 10 stores, 4 markets |
-| Named service offer | None on page | **Interior design, residential + corporate** | Gifting, hospitality ritual |
+| Named service offer | **Design consultation** (confirmed; now on the page) | **Interior design, residential + corporate** | Gifting, hospitality ritual |
 | Loyalty programme | None on page | Not evident | **Muse** |
-| Arabic | Locale published, page not localised | Local operator | Regional operator |
+| Arabic | Team bilingual, shopfront bilingual, **page still English-only** | Local operator | Regional operator |
 | CTAs on the About page | **Zero that render** | Present | Present |
 
 ---
@@ -79,6 +79,9 @@ Tanagra converts into **loyalty sign-ups and gifting**. The Conran Shop Kuwait A
 into **nothing** — all three of its CTAs have empty `cta_link` values and therefore do not render
 at all (see `01-audit.md`, finding A2).
 
+The sharpest part of this: you *have* the service Arcadia monetises. In-store design consultation
+exists and has never been mentioned on the page that exists to explain what you do.
+
 For a furniture basket in KWD, the About page is where a considered purchase gets its confidence.
 Right now that traffic reaches the bottom of the page and stops.
 
@@ -93,9 +96,11 @@ Right now that traffic reaches the bottom of the page and stops.
    Shopify Files library, two of them at 1920 x 1080, and the About page uses none of them. This
    needs no budget and no shoot — only the template swap, which is done. The storefront asset is
    the weakest at 1048 x 800; re-export it larger when convenient.
-4. **Answer Arcadia's services offer.** If in-store design consultation or a trade programme
-   exists, it belongs on this page. If it does not exist, that is a commercial gap worth a
-   separate conversation — it is how Arcadia monetises the same footfall.
+4. **Give the design consultation a real destination.** It is confirmed, and it is now named on
+   the page — that closes the service gap against Arcadia on paper. But the CTA currently lands on
+   the contact page, which is an inbox. Arcadia treats interior design as a business line with its
+   own route in; until this has a booking form or a named landing page, the offer is stated rather
+   than sold. This is now the single highest-value item on the list.
 5. **Transcreate the Arabic** rather than translating it. The `ar` locale is already published,
    so the plumbing is done and the content is missing. Luxury Arabic copy that reads as translated
    does measurable damage; budget a native transcreator, not a machine pass.

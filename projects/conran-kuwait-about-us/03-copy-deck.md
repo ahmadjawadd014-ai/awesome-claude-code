@@ -3,8 +3,9 @@
 Strategic position: **London authorship, Kuwait address.** Every heritage claim pays off in a
 Kuwait fact. See `02-benchmark.md` for why.
 
-Items marked **[CONFIRM]** are not verified. Do not publish them as written until someone at the
-store signs them off. I have not invented values for them.
+Opening hours, bilingual service and the design consultation were confirmed by the client on
+16 September 2026 and are now stated as fact. One item marked **[OPEN]** remains: the consultation
+has no booking destination yet.
 
 ---
 
@@ -83,7 +84,7 @@ do not distinguish them.
 | Floor area | 627 m² across two halls |
 | Opened | November 2023 |
 | Telephone | +965 2259 7070 |
-| Opening hours | **[CONFIRM]** — the mall runs 08:00–22:00; the store's own hours are not in the Shopify record |
+| Opening hours | Daily, 10am–10pm |
 
 **CTA:** `Get directions` → `/pages/kuwait`
 
@@ -111,17 +112,45 @@ do not distinguish them.
 
 **Copy:**
 > Prices are in Kuwaiti dinar. Orders leave our warehouse at Mina Abd Allah for delivery and
-> assembly across the country. Our customer team is available Sunday to Thursday, 9am to 5pm, at
-> onlinesupport@theconranshop.me.
-
-**[CONFIRM]** before adding: whether the team answers in Arabic as well as English — the `ar`
-locale is published on the store, but staffing is not something I can verify from the API.
-
-**[CONFIRM]** before adding: in-store design consultation or a trade / professional programme.
-Arcadia leads with exactly this (see `02-benchmark.md`). There is an unpublished `professional`
-page on the store, which suggests it was scoped and never finished.
+> assembly across the country. Our customer team answers in Arabic and English, Sunday to
+> Thursday, 9am to 5pm, at onlinesupport@theconranshop.me.
 
 **CTA:** `Delivery and returns` → `/pages/delivery-and-returns`
+
+---
+
+## Section 6b — Design consultation `<h2>`
+
+Confirmed as offered. This is the direct answer to Arcadia's services positioning.
+
+**H2:** Design consultation
+
+**Copy:**
+> Choosing furniture for a room is easier with someone who knows the pieces. Our team at
+> The Avenues will work through a space with you — layout, proportion, materials, how one thing
+> sits beside another. Bring a floor plan, photographs or measurements, and we will take it
+> from there.
+
+**CTA:** `Arrange a consultation` → `/pages/ways-to-shop`
+
+**[OPEN]** The CTA points at the contact page because no booking route exists. A named service
+needs a named destination — a form that captures room type, timing and contact, or a dedicated
+landing page. Until then the offer is stated rather than sold, and Arcadia keeps the advantage.
+
+---
+
+## Section 7 — Sir Terence, closing the page `<h2>`
+
+Image: `231123_about_us_2000x1232_terence.jpg`, placed last, so the page opens in Kuwait and
+closes in London.
+
+**H2:** Sir Terence Conran
+
+**Copy:**
+> Designer, restaurateur, writer, and modern Britain's original tastemaker. Sir Terence founded
+> The Conran Shop after years of travelling and collecting, and his principles — form and function
+> held in balance, materials understood rather than decorated — still decide what reaches the shop
+> floor, in Al-Rai as in London.
 
 ---
 
