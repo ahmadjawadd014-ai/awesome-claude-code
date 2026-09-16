@@ -1,0 +1,343 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "hide": false,
+        "center": true,
+        "copy_align": "max-w-4xl"
+      }
+    },
+    "kw-hero-image": {
+      "type": "cms-single-image",
+      "settings": {
+        "margin_bottom": false,
+        "margin_top": false,
+        "margin_size": "sm",
+        "margin_mobile": "",
+        "padding_bottom": false,
+        "padding_top": false,
+        "padding_size": "sm",
+        "padding_mobile": "",
+        "section_bg": "rgba(0,0,0,0)",
+        "section_bg_brand": "",
+        "default-text-color": "text-black",
+        "image": "shopify://shop_images/TCS_our_stores_pg_1048x800_kuwait.jpg",
+        "video": "",
+        "video_mobile": "",
+        "overlay_opacity": 0,
+        "title": "",
+        "media_credit": "",
+        "image_content_theme": "text-white",
+        "image_size": "w-full",
+        "image_size_fixed_pixel": 0,
+        "image_size_fixed_percentage": 0,
+        "center": true
+      }
+    },
+    "kw-opening": {
+      "type": "cms-text-block",
+      "blocks": {
+        "kw-opening-text": {
+          "type": "text-block",
+          "settings": {
+            "width": "w-full",
+            "margin_bottom": false,
+            "margin_top": false,
+            "margin_size": "md",
+            "margin_mobile": "",
+            "padding_bottom": false,
+            "padding_top": false,
+            "padding_size": "md",
+            "padding_mobile": "",
+            "section_bg": "rgba(0,0,0,0)",
+            "section_bg_brand": "",
+            "default-text-color": "text-black",
+            "text_center": true,
+            "title": "The Conran Shop in Kuwait",
+            "title_type": "h1",
+            "intro": "",
+            "copy": "<p>We opened at The Avenues in November 2023 — the first Conran Shop in the Middle East, and still the only one. Behind a custom oak storefront in Phase 1, two connected halls hold 627 square metres of furniture, lighting and objects for the home, chosen by the same eye that has chosen them in London since 1973.</p>",
+            "copy_html": "",
+            "cta_text": "Visit the store",
+            "cta_link": "/pages/kuwait",
+            "button_style": "btn-primary",
+            "open_new_window": false
+          }
+        }
+      },
+      "block_order": ["kw-opening-text"],
+      "settings": {
+        "margin_bottom": true,
+        "margin_top": true,
+        "margin_size": "sm",
+        "margin_mobile": "",
+        "padding_bottom": true,
+        "padding_top": false,
+        "padding_size": "sm",
+        "padding_mobile": "",
+        "section_bg": "rgba(0,0,0,0)",
+        "section_bg_brand": "",
+        "default-text-color": "text-black"
+      }
+    },
+    "kw-heritage-image": {
+      "type": "cms-single-image",
+      "settings": {
+        "margin_bottom": false,
+        "margin_top": false,
+        "margin_size": "sm",
+        "margin_mobile": "",
+        "padding_bottom": false,
+        "padding_top": false,
+        "padding_size": "sm",
+        "padding_mobile": "",
+        "section_bg": "rgba(0,0,0,0)",
+        "section_bg_brand": "",
+        "default-text-color": "text-black",
+        "image": "shopify://shop_images/231123_about_us_2000x1232_terence.jpg",
+        "video": "",
+        "video_mobile": "",
+        "overlay_opacity": 0,
+        "title": "",
+        "media_credit": "",
+        "image_content_theme": "text-white",
+        "image_size": "w-full",
+        "image_size_fixed_pixel": 0,
+        "image_size_fixed_percentage": 0,
+        "center": true
+      }
+    },
+    "kw-heritage": {
+      "type": "cms-text-block",
+      "blocks": {
+        "kw-heritage-text": {
+          "type": "text-block",
+          "settings": {
+            "width": "w-full",
+            "margin_bottom": false,
+            "margin_top": false,
+            "margin_size": "md",
+            "margin_mobile": "",
+            "padding_bottom": false,
+            "padding_top": false,
+            "padding_size": "md",
+            "padding_mobile": "",
+            "section_bg": "rgba(0,0,0,0)",
+            "section_bg_brand": "",
+            "default-text-color": "text-black",
+            "text_center": true,
+            "title": "London, 1973",
+            "title_type": "h2",
+            "intro": "",
+            "copy": "<p>The Conran Shop opened on Fulham Road in 1973. Sir Terence Conran — designer, restaurateur, writer, and modern Britain's original tastemaker — built it on one straightforward conviction: that good design should not be reserved for a few. That conviction carried the shop to Paris, Seoul, Tokyo and now to Al-Rai.</p><p>What we brought to Kuwait is not a reduced version of London. It is the same edit, held to the same standard, for homes here.</p>",
+            "copy_html": "",
+            "cta_text": "",
+            "cta_link": "",
+            "button_style": "btn-primary",
+            "open_new_window": false
+          }
+        }
+      },
+      "block_order": ["kw-heritage-text"],
+      "settings": {
+        "margin_bottom": true,
+        "margin_top": true,
+        "margin_size": "sm",
+        "margin_mobile": "",
+        "padding_bottom": true,
+        "padding_top": false,
+        "padding_size": "xs",
+        "padding_mobile": "",
+        "section_bg": "rgba(0,0,0,0)",
+        "section_bg_brand": "",
+        "default-text-color": "text-black"
+      }
+    },
+    "kw-store": {
+      "type": "cms-text-block",
+      "blocks": {
+        "kw-store-text": {
+          "type": "text-block",
+          "settings": {
+            "width": "w-full",
+            "margin_bottom": false,
+            "margin_top": false,
+            "margin_size": "md",
+            "margin_mobile": "",
+            "padding_bottom": false,
+            "padding_top": false,
+            "padding_size": "md",
+            "padding_mobile": "",
+            "section_bg": "rgba(0,0,0,0)",
+            "section_bg_brand": "",
+            "default-text-color": "text-black",
+            "text_center": true,
+            "title": "The store at The Avenues",
+            "title_type": "h2",
+            "intro": "",
+            "copy": "<p>Two connected halls in Phase 1, set behind a storefront made to order in oak. Inside: concrete, ribbed glass and deep wall colours, and room sets built to be walked through rather than looked at. Our team will read a floor plan with you, work through a room, and arrange delivery anywhere in Kuwait.</p>",
+            "copy_html": "<dl class=\"store-spec\"><dt>Address</dt><dd>The Avenues, Phase 1, Al-Rai, Kuwait</dd><dt>Floor area</dt><dd>627 m&sup2; across two halls</dd><dt>Opened</dt><dd>November 2023</dd><dt>Telephone</dt><dd><a href=\"tel:+96522597070\">+965 2259 7070</a></dd></dl>",
+            "cta_text": "Get directions",
+            "cta_link": "/pages/kuwait",
+            "button_style": "btn-primary",
+            "open_new_window": false
+          }
+        }
+      },
+      "block_order": ["kw-store-text"],
+      "settings": {
+        "margin_bottom": true,
+        "margin_top": true,
+        "margin_size": "sm",
+        "margin_mobile": "",
+        "padding_bottom": true,
+        "padding_top": false,
+        "padding_size": "sm",
+        "padding_mobile": "",
+        "section_bg": "rgba(0,0,0,0)",
+        "section_bg_brand": "",
+        "default-text-color": "text-black"
+      }
+    },
+    "kw-edit-image": {
+      "type": "cms-single-image",
+      "settings": {
+        "margin_bottom": false,
+        "margin_top": false,
+        "margin_size": "sm",
+        "margin_mobile": "",
+        "padding_bottom": false,
+        "padding_top": false,
+        "padding_size": "sm",
+        "padding_mobile": "",
+        "section_bg": "rgba(0,0,0,0)",
+        "section_bg_brand": "",
+        "default-text-color": "text-black",
+        "image": "shopify://shop_images/231122_about_us_2000x1232_cross_leg_blue.jpg",
+        "video": "",
+        "video_mobile": "",
+        "overlay_opacity": 0,
+        "title": "",
+        "media_credit": "",
+        "image_content_theme": "text-white",
+        "image_size": "w-full",
+        "image_size_fixed_pixel": 0,
+        "image_size_fixed_percentage": 0,
+        "center": true
+      }
+    },
+    "kw-edit": {
+      "type": "cms-text-block",
+      "blocks": {
+        "kw-edit-text": {
+          "type": "text-block",
+          "settings": {
+            "width": "w-full",
+            "margin_bottom": false,
+            "margin_top": false,
+            "margin_size": "md",
+            "margin_mobile": "",
+            "padding_bottom": false,
+            "padding_top": false,
+            "padding_size": "md",
+            "padding_mobile": "",
+            "section_bg": "rgba(0,0,0,0)",
+            "section_bg_brand": "",
+            "default-text-color": "text-black",
+            "text_center": true,
+            "title": "What we carry",
+            "title_type": "h2",
+            "intro": "",
+            "copy": "<p>Our own collections sit at the centre of the shop — the Iris Lounge Chair, the Arbor Sofa, the Flow Table Lamp among them — drawn in-house by our London studio or with designers we have worked alongside for years, and made by manufacturers who specialise in one thing and do it properly. Around them, the houses we have long admired: Knoll, Vitra, Artemide, Glas Italia.</p><p>This is the part that cannot be found elsewhere in the Gulf.</p>",
+            "copy_html": "",
+            "cta_text": "Shop furniture",
+            "cta_link": "/collections/furniture",
+            "button_style": "btn-primary",
+            "open_new_window": false
+          }
+        }
+      },
+      "block_order": ["kw-edit-text"],
+      "settings": {
+        "margin_bottom": true,
+        "margin_top": true,
+        "margin_size": "sm",
+        "margin_mobile": "",
+        "padding_bottom": true,
+        "padding_top": false,
+        "padding_size": "sm",
+        "padding_mobile": "",
+        "section_bg": "rgba(0,0,0,0)",
+        "section_bg_brand": "",
+        "default-text-color": "text-black"
+      }
+    },
+    "kw-buying": {
+      "type": "cms-text-block",
+      "blocks": {
+        "kw-buying-text": {
+          "type": "text-block",
+          "settings": {
+            "width": "w-full",
+            "margin_bottom": false,
+            "margin_top": false,
+            "margin_size": "md",
+            "margin_mobile": "",
+            "padding_bottom": false,
+            "padding_top": false,
+            "padding_size": "md",
+            "padding_mobile": "",
+            "section_bg": "rgba(0,0,0,0)",
+            "section_bg_brand": "",
+            "default-text-color": "text-black",
+            "text_center": true,
+            "title": "Buying from us in Kuwait",
+            "title_type": "h2",
+            "intro": "",
+            "copy": "<p>Prices are in Kuwaiti dinar. Orders leave our warehouse at Mina Abd Allah for delivery and assembly across the country. Our customer team is available Sunday to Thursday, 9am to 5pm, at <a href=\"mailto:onlinesupport@theconranshop.me\">onlinesupport@theconranshop.me</a>.</p>",
+            "copy_html": "",
+            "cta_text": "Delivery and returns",
+            "cta_link": "/pages/delivery-and-returns",
+            "button_style": "btn-primary",
+            "open_new_window": false
+          }
+        }
+      },
+      "block_order": ["kw-buying-text"],
+      "settings": {
+        "margin_bottom": true,
+        "margin_top": true,
+        "margin_size": "sm",
+        "margin_mobile": "",
+        "padding_bottom": true,
+        "padding_top": false,
+        "padding_size": "xl",
+        "padding_mobile": "",
+        "section_bg": "rgba(0,0,0,0)",
+        "section_bg_brand": "",
+        "default-text-color": "text-black"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "kw-hero-image",
+    "kw-opening",
+    "kw-heritage-image",
+    "kw-heritage",
+    "kw-store",
+    "kw-edit-image",
+    "kw-edit",
+    "kw-buying"
+  ]
+}

@@ -1,0 +1,404 @@
+<title>Conran Kuwait About Page</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500&display=swap">
+
+<style>
+  :root {
+    /* Palette drawn from the store's own materials: oak front, concrete floor,
+       ribbed glass partitions. Cool off-white, not cream. */
+    --ink:      #15161a;
+    --paper:    #f7f7f4;
+    --concrete: #e6e6e1;
+    --rule:     #c9cec9;
+    --oak:      #a9743c;
+    --muted:    #6b6e70;
+    --band-a:   #dedcd5;
+    --band-b:   #cfcdc4;
+
+    --display: "Familjen Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --body:    "Newsreader", Georgia, "Times New Roman", serif;
+    --mono:    "IBM Plex Mono", "SF Mono", Menlo, monospace;
+
+    --gutter: 16px;
+    --measure: 60ch;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ink:      #e9e9e4;
+      --paper:    #111311;
+      --concrete: #1b1e1c;
+      --rule:     #3a403b;
+      --oak:      #c99657;
+      --muted:    #9ba09c;
+      --band-a:   #232623;
+      --band-b:   #2c302c;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --ink:      #e9e9e4;
+    --paper:    #111311;
+    --concrete: #1b1e1c;
+    --rule:     #3a403b;
+    --oak:      #c99657;
+    --muted:    #9ba09c;
+    --band-a:   #232623;
+    --band-b:   #2c302c;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--body);
+    font-size: 18px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ---- Reviewer strip ------------------------------------------------ */
+  .proposal-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 18px;
+    align-items: baseline;
+    padding-block: 10px;
+    padding-left: var(--gutter);
+    padding-right: var(--gutter);
+    background: var(--ink);
+    color: var(--paper);
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .proposal-bar strong { font-weight: 500; color: var(--oak); }
+  .proposal-bar span { color: var(--paper); opacity: 0.66; text-transform: none; letter-spacing: 0.02em; }
+
+  /* ---- Layout -------------------------------------------------------- */
+  .wrap {
+    padding-left: var(--gutter);
+    padding-right: var(--gutter);
+  }
+
+  .col {
+    max-width: var(--measure);
+    margin-inline: auto;
+    padding-block: clamp(44px, 8vw, 88px);
+    text-align: center;
+  }
+
+  /* ---- Material bands standing in for photography -------------------- */
+  .band {
+    position: relative;
+    aspect-ratio: 2000 / 1232;
+    max-width: 100%;
+    display: grid;
+    place-items: end start;
+    overflow: hidden;
+  }
+  @media (max-width: 640px) { .band { aspect-ratio: 4 / 3; } }
+
+  .band-oak {
+    background:
+      repeating-linear-gradient(94deg,
+        rgba(0,0,0,0.05) 0 2px, rgba(0,0,0,0) 2px 9px,
+        rgba(0,0,0,0.03) 9px 11px, rgba(0,0,0,0) 11px 23px),
+      linear-gradient(168deg, var(--band-a), var(--band-b));
+  }
+  .band-concrete {
+    background:
+      radial-gradient(60% 80% at 22% 28%, rgba(0,0,0,0.05), rgba(0,0,0,0) 70%),
+      radial-gradient(50% 60% at 78% 70%, rgba(0,0,0,0.04), rgba(0,0,0,0) 70%),
+      linear-gradient(190deg, var(--band-b), var(--band-a));
+  }
+  .band-ribbed {
+    background:
+      repeating-linear-gradient(90deg,
+        rgba(0,0,0,0.07) 0 1px,
+        rgba(255,255,255,0.05) 1px 7px,
+        rgba(0,0,0,0.035) 7px 14px),
+      linear-gradient(150deg, var(--band-a), var(--band-b));
+  }
+
+  .band-spec {
+    margin: 0;
+    padding: 14px 16px;
+    font-family: var(--mono);
+    font-size: 11px;
+    line-height: 1.7;
+    letter-spacing: 0.03em;
+    color: var(--ink);
+    background: var(--paper);
+    border-top: 2px solid var(--oak);
+    max-width: min(100%, 420px);
+  }
+  .band-spec b {
+    display: block;
+    font-weight: 500;
+    color: var(--oak);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 3px;
+  }
+
+  /* ---- Type ---------------------------------------------------------- */
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 18px;
+  }
+  .eyebrow::before {
+    content: "";
+    display: block;
+    width: 34px;
+    height: 2px;
+    background: var(--oak);
+    margin: 0 auto 16px;
+  }
+
+  h1, h2 {
+    font-family: var(--display);
+    font-weight: 600;
+    letter-spacing: -0.022em;
+    text-wrap: balance;
+    margin: 0 0 22px;
+  }
+  h1 { font-size: clamp(2.1rem, 6.4vw, 3.5rem); line-height: 1.05; }
+  h2 { font-size: clamp(1.55rem, 4vw, 2.3rem); line-height: 1.12; }
+
+  p { margin: 0 0 1.15em; }
+  p:last-of-type { margin-bottom: 0; }
+
+  .lede { font-size: clamp(1.06rem, 2.1vw, 1.3rem); line-height: 1.55; }
+
+  a { color: inherit; }
+
+  .cta {
+    display: inline-block;
+    margin-top: 30px;
+    font-family: var(--display);
+    font-size: 0.86rem;
+    font-weight: 500;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--ink);
+    border-bottom: 2px solid var(--oak);
+    padding-bottom: 5px;
+  }
+  .cta:hover, .cta:focus-visible { color: var(--oak); }
+  a:focus-visible { outline: 2px solid var(--oak); outline-offset: 4px; }
+
+  /* ---- Store specification sheet ------------------------------------- */
+  .spec {
+    margin: 34px 0 0;
+    text-align: left;
+    border-top: 1px solid var(--rule);
+    font-family: var(--mono);
+    font-size: 13px;
+  }
+  .spec > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 20px;
+    justify-content: space-between;
+    padding: 11px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .spec dt {
+    color: var(--muted);
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    font-size: 11px;
+    padding-top: 2px;
+  }
+  .spec dd {
+    margin: 0;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+    flex: 1 1 auto;
+  }
+  .spec dd.unconfirmed { color: var(--oak); }
+
+  /* ---- Appendix ------------------------------------------------------ */
+  .appendix {
+    background: var(--concrete);
+    border-top: 2px solid var(--oak);
+  }
+  .appendix-inner {
+    max-width: 760px;
+    margin-inline: auto;
+    padding-block: clamp(36px, 6vw, 60px);
+    font-family: var(--mono);
+    font-size: 13px;
+    line-height: 1.75;
+  }
+  .appendix h3 {
+    font-family: var(--display);
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin: 0 0 18px;
+  }
+  .appendix ul { margin: 0 0 26px; padding-left: 1.1em; }
+  .appendix li { margin-bottom: 9px; }
+  .appendix li:last-child { margin-bottom: 0; }
+  .appendix .flag { color: var(--oak); font-weight: 500; }
+  .appendix p { color: var(--muted); }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+  }
+</style>
+
+<div class="proposal-bar">
+  <strong>Redesign proposal</strong>
+  <span>The Conran Shop Kuwait &middot; /pages/about-us &middot; 16 Sep 2026 &middot; not live</span>
+</div>
+
+<!-- Hero ---------------------------------------------------------------- -->
+<div class="band band-oak">
+  <p class="band-spec">
+    <b>Image 1 of 3 — to be shot</b>
+    The Avenues storefront, custom oak front, exterior or threshold.
+    2000 &times; 1232. Currently standing in with
+    TCS_our_stores_pg_1048x800_kuwait.jpg. Replaces the London Sloane Square window.
+  </p>
+</div>
+
+<div class="wrap">
+  <section class="col">
+    <p class="eyebrow">The Avenues &middot; Phase 1 &middot; Al-Rai</p>
+    <h1>The Conran Shop in Kuwait</h1>
+    <p class="lede">
+      We opened at The Avenues in November 2023 — the first Conran Shop in the Middle East, and
+      still the only one. Behind a custom oak storefront in Phase 1, two connected halls hold
+      627 square metres of furniture, lighting and objects for the home, chosen by the same eye
+      that has chosen them in London since 1973.
+    </p>
+    <a class="cta" href="/pages/kuwait">Visit the store</a>
+  </section>
+</div>
+
+<!-- Heritage ------------------------------------------------------------ -->
+<div class="band band-concrete">
+  <p class="band-spec">
+    <b>Image 2 of 3 — asset exists</b>
+    231123_about_us_2000x1232_terence.jpg — Sir Terence Conran.
+    Keep. The one London image that earns its place.
+  </p>
+</div>
+
+<div class="wrap">
+  <section class="col">
+    <p class="eyebrow">Fulham Road, 1973</p>
+    <h2>London, 1973</h2>
+    <p>
+      The Conran Shop opened on Fulham Road in 1973. Sir Terence Conran — designer, restaurateur,
+      writer, and modern Britain's original tastemaker — built it on one straightforward
+      conviction: that good design should not be reserved for a few. That conviction carried the
+      shop to Paris, Seoul, Tokyo and now to Al-Rai.
+    </p>
+    <p>
+      What we brought to Kuwait is not a reduced version of London. It is the same edit, held to
+      the same standard, for homes here.
+    </p>
+  </section>
+
+  <!-- Store --------------------------------------------------------------- -->
+  <section class="col">
+    <p class="eyebrow">Two halls, 627 m&sup2;</p>
+    <h2>The store at The Avenues</h2>
+    <p>
+      Two connected halls in Phase 1, set behind a storefront made to order in oak. Inside:
+      concrete, ribbed glass and deep wall colours, and room sets built to be walked through
+      rather than looked at. Our team will read a floor plan with you, work through a room, and
+      arrange delivery anywhere in Kuwait.
+    </p>
+
+    <dl class="spec">
+      <div><dt>Address</dt><dd>The Avenues, Phase 1, Al-Rai, Kuwait</dd></div>
+      <div><dt>Floor area</dt><dd>627 m&sup2; across two halls</dd></div>
+      <div><dt>Opened</dt><dd>November 2023</dd></div>
+      <div><dt>Telephone</dt><dd><a href="tel:+96522597070">+965 2259 7070</a></dd></div>
+      <div><dt>Opening hours</dt><dd class="unconfirmed">To confirm with the store</dd></div>
+    </dl>
+
+    <a class="cta" href="/pages/kuwait">Get directions</a>
+  </section>
+</div>
+
+<!-- The edit ------------------------------------------------------------- -->
+<div class="band band-ribbed">
+  <p class="band-spec">
+    <b>Image 3 of 3 — asset exists</b>
+    231122_about_us_2000x1232_cross_leg_blue.jpg — product.
+    Replace with a Kuwait room set once the shoot happens.
+  </p>
+</div>
+
+<div class="wrap">
+  <section class="col">
+    <p class="eyebrow">Our own designs, and the houses we admire</p>
+    <h2>What we carry</h2>
+    <p>
+      Our own collections sit at the centre of the shop — the Iris Lounge Chair, the Arbor Sofa,
+      the Flow Table Lamp among them — drawn in-house by our London studio or with designers we
+      have worked alongside for years, and made by manufacturers who specialise in one thing and
+      do it properly. Around them, the houses we have long admired: Knoll, Vitra, Artemide,
+      Glas Italia.
+    </p>
+    <p>This is the part that cannot be found elsewhere in the Gulf.</p>
+    <a class="cta" href="/collections/furniture">Shop furniture</a>
+  </section>
+
+  <!-- Buying -------------------------------------------------------------- -->
+  <section class="col">
+    <p class="eyebrow">Delivery across Kuwait</p>
+    <h2>Buying from us in Kuwait</h2>
+    <p>
+      Prices are in Kuwaiti dinar. Orders leave our warehouse at Mina Abd Allah for delivery and
+      assembly across the country. Our customer team is available Sunday to Thursday, 9am to 5pm,
+      at <a href="mailto:onlinesupport@theconranshop.me">onlinesupport@theconranshop.me</a>.
+    </p>
+    <a class="cta" href="/pages/delivery-and-returns">Delivery and returns</a>
+  </section>
+</div>
+
+<!-- Appendix ------------------------------------------------------------- -->
+<div class="appendix wrap">
+  <div class="appendix-inner">
+    <h3>Before this goes live</h3>
+    <ul>
+      <li><span class="flag">Confirm</span> the store's own opening hours. The mall runs 08:00–22:00; the store's hours are not in the Shopify record and I have not invented them.</li>
+      <li><span class="flag">Confirm</span> whether the customer team answers in Arabic. The <code>ar</code> locale is published on the store, but staffing is not visible from the API.</li>
+      <li><span class="flag">Confirm</span> whether in-store design consultation or a trade programme exists. Arcadia leads with exactly this. There is an unpublished <code>professional</code> page on the store, which suggests it was scoped and dropped.</li>
+      <li><span class="flag">Commission</span> Kuwait photography. Every image on the current page is London. The Avenues store is the strongest unused asset you have.</li>
+      <li><span class="flag">Transcreate</span> the Arabic rather than translating it. A draft is in the copy deck, marked not for publication.</li>
+    </ul>
+
+    <h3>What this fixes</h3>
+    <ul>
+      <li>Four <code>&lt;h1&gt;</code> elements become one.</li>
+      <li>Three call-to-action buttons that never rendered — all had empty <code>cta_link</code> values — become four that work.</li>
+      <li><code>button_style</code> corrected from <code>primary</code>, which is not a valid option in the section schema, to <code>btn-primary</code>.</li>
+      <li>The 2023 anniversary headline "50 Years of The Conran Shop" is retired.</li>
+      <li>The disabled block claiming a 1972 founding, which contradicts the live 1973 date, is deleted.</li>
+      <li>Kuwait appears on the page — address, floor area, telephone, currency, warehouse, delivery.</li>
+    </ul>
+
+    <p>
+      Drop-in template: <code>templates/page.about-us.json</code>. Full reasoning in
+      <code>01-audit.md</code>, <code>02-benchmark.md</code> and <code>03-copy-deck.md</code>.
+    </p>
+  </div>
+</div>
