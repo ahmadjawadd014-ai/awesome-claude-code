@@ -1,0 +1,335 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "hide": false,
+        "center": true,
+        "copy_align": "max-w-4xl"
+      }
+    },
+    "756f455e-3641-4198-8f4f-6b8d89e70eb5": {
+      "type": "cms-single-image",
+      "settings": {
+        "margin_bottom": false,
+        "margin_top": false,
+        "margin_size": "sm",
+        "margin_mobile": "",
+        "padding_bottom": false,
+        "padding_top": false,
+        "padding_size": "sm",
+        "padding_mobile": "",
+        "section_bg": "rgba(0,0,0,0)",
+        "section_bg_brand": "",
+        "default-text-color": "text-black",
+        "image": "shopify://shop_images/230914_TCS_sloane_window_man_01.jpg",
+        "video": "",
+        "video_mobile": "",
+        "overlay_opacity": 0,
+        "title": "",
+        "media_credit": "",
+        "image_content_theme": "text-white",
+        "image_size": "w-full",
+        "image_size_fixed_pixel": 0,
+        "image_size_fixed_percentage": 0,
+        "center": true
+      }
+    },
+    "43a6b99f-5757-40e7-a23e-897ad0f2b681": {
+      "type": "cms-single-image",
+      "disabled": true,
+      "settings": {
+        "margin_bottom": false,
+        "margin_top": false,
+        "margin_size": "sm",
+        "margin_mobile": "",
+        "padding_bottom": false,
+        "padding_top": false,
+        "padding_size": "sm",
+        "padding_mobile": "",
+        "section_bg": "rgba(0,0,0,0)",
+        "section_bg_brand": "",
+        "default-text-color": "text-black",
+        "image": "shopify://shop_images/231122_about_us_bibendum.jpg",
+        "video": "",
+        "video_mobile": "",
+        "overlay_opacity": 0,
+        "title": "",
+        "media_credit": "",
+        "image_content_theme": "text-white",
+        "image_size": "full",
+        "image_size_fixed_pixel": 0,
+        "image_size_fixed_percentage": 65,
+        "center": true
+      }
+    },
+    "ba7f8722-7360-445a-af8e-5e3c259b376e": {
+      "type": "cms-text-block",
+      "blocks": {
+        "31a28a57-3ee6-40f1-b85f-34826c2c0815": {
+          "type": "text-block",
+          "disabled": true,
+          "settings": {
+            "width": "w-full max-w-4xl m-auto",
+            "margin_bottom": false,
+            "margin_top": false,
+            "margin_size": "md",
+            "margin_mobile": "",
+            "padding_bottom": false,
+            "padding_top": false,
+            "padding_size": "md",
+            "padding_mobile": "",
+            "section_bg": "rgba(0,0,0,0)",
+            "section_bg_brand": "",
+            "default-text-color": "text-black",
+            "text_center": true,
+            "title": "<p>50 Years of The Conran Shop</p>",
+            "title_type": "h1",
+            "intro": "",
+            "copy": "<p>In 1972 on London’s Fulham Road the Conran Shop opened its doors for the first time. Since then, retail spaces across the globe have followed, reinventing neighbourhoods and building a design conscious following. A name now synonymous with good design, The Conran Shop is a curated showcase of innovative and contemporary designs across furniture, lighting and home accessories. We are the home of considered design and curated living.   </p>",
+            "copy_html": "",
+            "cta_text": "",
+            "cta_link": "https://www.theconranshop.com.kw/collections/furniture?prod-data_designer=matthew-hilton",
+            "button_style": "primary",
+            "open_new_window": false
+          }
+        }
+      },
+      "block_order": [
+        "31a28a57-3ee6-40f1-b85f-34826c2c0815"
+      ],
+      "disabled": true,
+      "settings": {
+        "margin_bottom": true,
+        "margin_top": true,
+        "margin_size": "sm",
+        "margin_mobile": "",
+        "padding_bottom": true,
+        "padding_top": false,
+        "padding_size": "sm",
+        "padding_mobile": "",
+        "section_bg": "rgba(0,0,0,0)",
+        "section_bg_brand": "",
+        "default-text-color": "text-black"
+      }
+    },
+    "970d56ac-28d1-4ebc-bafa-1d3ddc197877": {
+      "type": "cms-text-block",
+      "blocks": {
+        "49650991-92ff-4cd0-bbbe-9c7491f42ee5": {
+          "type": "text-block",
+          "settings": {
+            "width": "w-full",
+            "margin_bottom": false,
+            "margin_top": false,
+            "margin_size": "md",
+            "margin_mobile": "",
+            "padding_bottom": false,
+            "padding_top": false,
+            "padding_size": "md",
+            "padding_mobile": "",
+            "section_bg": "rgba(0,0,0,0)",
+            "section_bg_brand": "",
+            "default-text-color": "text-black",
+            "text_center": true,
+            "title": "<p>50 Years of The Conran Shop</p>",
+            "title_type": "h1",
+            "intro": "",
+            "copy": "<p>In 1973 on London’s Fulham Road the Conran Shop opened its doors for the first time. Since then, retail spaces across the globe have followed, reinventing neighbourhoods and building a design conscious following. A name now synonymous with good design, The Conran Shop is a curated showcase of innovative and contemporary designs across furniture, lighting and home accessories. We are the home of considered design and curated living. </p>",
+            "copy_html": "",
+            "cta_text": "Discover Daniel Schofield's Designs",
+            "cta_link": "",
+            "button_style": "primary",
+            "open_new_window": false
+          }
+        }
+      },
+      "block_order": [
+        "49650991-92ff-4cd0-bbbe-9c7491f42ee5"
+      ],
+      "settings": {
+        "margin_bottom": true,
+        "margin_top": true,
+        "margin_size": "sm",
+        "margin_mobile": "",
+        "padding_bottom": true,
+        "padding_top": false,
+        "padding_size": "sm",
+        "padding_mobile": "",
+        "section_bg": "rgba(0,0,0,0)",
+        "section_bg_brand": "",
+        "default-text-color": "text-black"
+      }
+    },
+    "6bb03f82-a43d-40da-aca4-90cf6e22e264": {
+      "type": "cms-single-image",
+      "settings": {
+        "margin_bottom": false,
+        "margin_top": false,
+        "margin_size": "sm",
+        "margin_mobile": "",
+        "padding_bottom": false,
+        "padding_top": false,
+        "padding_size": "sm",
+        "padding_mobile": "",
+        "section_bg": "rgba(0,0,0,0)",
+        "section_bg_brand": "",
+        "default-text-color": "text-black",
+        "image": "shopify://shop_images/231123_about_us_2000x1232_terence.jpg",
+        "video": "",
+        "video_mobile": "",
+        "overlay_opacity": 0,
+        "title": "",
+        "media_credit": "",
+        "image_content_theme": "text-white",
+        "image_size": "w-full",
+        "image_size_fixed_pixel": 0,
+        "image_size_fixed_percentage": 0,
+        "center": true
+      }
+    },
+    "9fb27410-6843-4ac4-8fcc-de10a06214fb": {
+      "type": "cms-text-block",
+      "blocks": {
+        "859b8867-f159-4b1c-abee-fe5fce57db72": {
+          "type": "text-block",
+          "settings": {
+            "width": "w-full",
+            "margin_bottom": false,
+            "margin_top": false,
+            "margin_size": "md",
+            "margin_mobile": "",
+            "padding_bottom": false,
+            "padding_top": false,
+            "padding_size": "md",
+            "padding_mobile": "",
+            "section_bg": "rgba(0,0,0,0)",
+            "section_bg_brand": "",
+            "default-text-color": "text-black",
+            "text_center": true,
+            "title": "<p>Sir Terence Conran</p>",
+            "title_type": "h1",
+            "intro": "",
+            "copy": "<p>Trailblazing innovator, architect, restauranteur, writer and designer, Sir Terence Conran remains a voice of authority in contemporary design today. Through founding The Conran Shop he spearheaded a bold new era of modern living, informed by his travels and driven by a fundamental belief that great design should be available to everyone. Hailed as modern Britain’s original tastemaker, Sir Terence’s unrivalled vision has influenced many of the ways we furnish and decorate our homes today and it is in his distinguished design principles that we carry on his legacy.</p>",
+            "copy_html": "",
+            "cta_text": "Discover Daniel Schofield's Designs",
+            "cta_link": "",
+            "button_style": "primary",
+            "open_new_window": false
+          }
+        }
+      },
+      "block_order": [
+        "859b8867-f159-4b1c-abee-fe5fce57db72"
+      ],
+      "settings": {
+        "margin_bottom": true,
+        "margin_top": true,
+        "margin_size": "sm",
+        "margin_mobile": "",
+        "padding_bottom": true,
+        "padding_top": false,
+        "padding_size": "xs",
+        "padding_mobile": "",
+        "section_bg": "rgba(0,0,0,0)",
+        "section_bg_brand": "",
+        "default-text-color": "text-black"
+      }
+    },
+    "d47db938-e01c-42aa-a154-2141e9bfac90": {
+      "type": "cms-single-image",
+      "settings": {
+        "margin_bottom": false,
+        "margin_top": false,
+        "margin_size": "sm",
+        "margin_mobile": "",
+        "padding_bottom": false,
+        "padding_top": false,
+        "padding_size": "sm",
+        "padding_mobile": "",
+        "section_bg": "rgba(0,0,0,0)",
+        "section_bg_brand": "",
+        "default-text-color": "text-black",
+        "image": "shopify://shop_images/231122_about_us_2000x1232_cross_leg_blue.jpg",
+        "video": "",
+        "video_mobile": "",
+        "overlay_opacity": 0,
+        "title": "",
+        "media_credit": "",
+        "image_content_theme": "text-white",
+        "image_size": "w-full",
+        "image_size_fixed_pixel": 0,
+        "image_size_fixed_percentage": 0,
+        "center": true
+      }
+    },
+    "b8b370c5-ca72-4d0e-bc2b-aae5fd52de4e": {
+      "type": "cms-text-block",
+      "blocks": {
+        "813e4094-b7f3-418c-9a26-c7d705046b88": {
+          "type": "text-block",
+          "settings": {
+            "width": "w-full",
+            "margin_bottom": false,
+            "margin_top": false,
+            "margin_size": "md",
+            "margin_mobile": "",
+            "padding_bottom": false,
+            "padding_top": false,
+            "padding_size": "md",
+            "padding_mobile": "",
+            "section_bg": "rgba(0,0,0,0)",
+            "section_bg_brand": "",
+            "default-text-color": "text-black",
+            "text_center": true,
+            "title": "<p>Our Product</p>",
+            "title_type": "h1",
+            "intro": "",
+            "copy": "<p>With our exclusive designs we continue to build upon our rich heritage and the work of Sir Terence today. Led by an unwavering passion for craftsmanship, an acute understanding of materials and the desire to perfectly blend form with function all our designs are created in-house by our London creative teams, or in collaboration with a network of established, often Award Winning, designers. These are brought to life by skilled manufacturers and artisans from around the globe who are experts in their craft.</p>",
+            "copy_html": "",
+            "cta_text": "Discover Huw Evans' Designs",
+            "cta_link": "",
+            "button_style": "primary",
+            "open_new_window": false
+          }
+        }
+      },
+      "block_order": [
+        "813e4094-b7f3-418c-9a26-c7d705046b88"
+      ],
+      "settings": {
+        "margin_bottom": true,
+        "margin_top": true,
+        "margin_size": "sm",
+        "margin_mobile": "",
+        "padding_bottom": true,
+        "padding_top": false,
+        "padding_size": "xl",
+        "padding_mobile": "",
+        "section_bg": "rgba(0,0,0,0)",
+        "section_bg_brand": "",
+        "default-text-color": "text-black"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "756f455e-3641-4198-8f4f-6b8d89e70eb5",
+    "43a6b99f-5757-40e7-a23e-897ad0f2b681",
+    "ba7f8722-7360-445a-af8e-5e3c259b376e",
+    "970d56ac-28d1-4ebc-bafa-1d3ddc197877",
+    "6bb03f82-a43d-40da-aca4-90cf6e22e264",
+    "9fb27410-6843-4ac4-8fcc-de10a06214fb",
+    "d47db938-e01c-42aa-a154-2141e9bfac90",
+    "b8b370c5-ca72-4d0e-bc2b-aae5fd52de4e"
+  ]
+}
