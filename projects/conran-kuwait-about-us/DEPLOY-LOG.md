@@ -29,6 +29,25 @@ wrapper, so they were wrapped in `<p>` — which is exactly what the original pa
 correction to finding A4 in `01-audit.md`: that invalid `<h1><p>…</p></h1>` nesting is forced by
 the theme, not a mistake by whoever built the page.
 
+### Verified after deploy
+
+| Check | Result |
+|---|---|
+| Staged theme file size | 11,858 bytes — byte-for-byte match with the local payload |
+| Live theme file size | 8,780 bytes — **unchanged** |
+| `<h1>` count | 1 (was 4) |
+| CTAs with a real link | 5 (was 0 that rendered) |
+| Images | 4, all Kuwait store except the founder portrait |
+| Section order | main, hero, opening, heritage-image, heritage, store, edit-image, edit, consultation, buying, founder-image, founder |
+
+### Preview URL
+
+```
+https://www.theconranshop.com.kw/pages/about-us?preview_theme_id=195160113523
+```
+
+Open it while logged into Shopify admin.
+
 ### To go live
 
 Preferred, minimal blast radius:
