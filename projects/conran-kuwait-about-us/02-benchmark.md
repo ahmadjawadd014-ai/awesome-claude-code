@@ -89,9 +89,10 @@ Right now that traffic reaches the bottom of the page and stops.
    `btn-primary` or the buttons render unstyled.
 2. **Rewrite Kuwait-first** using the copy deck in `03-copy-deck.md` and the drop-in template in
    `templates/page.about-us.json`.
-3. **Commission Kuwait photography.** Every image on the page is London. The Avenues store is
-   genuinely good-looking — the oak front, the two halls, the room sets. Not using it is the
-   single biggest missed asset. Until then the redesign ships with a clearly marked placeholder.
+3. **Use the Kuwait photography you already own.** Three Kuwait store images are sitting in your
+   Shopify Files library, two of them at 1920 x 1080, and the About page uses none of them. This
+   needs no budget and no shoot — only the template swap, which is done. The storefront asset is
+   the weakest at 1048 x 800; re-export it larger when convenient.
 4. **Answer Arcadia's services offer.** If in-store design consultation or a trade programme
    exists, it belongs on this page. If it does not exist, that is a commercial gap worth a
    separate conversation — it is how Arcadia monetises the same footfall.

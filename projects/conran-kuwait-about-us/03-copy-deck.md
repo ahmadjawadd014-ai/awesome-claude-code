@@ -26,9 +26,13 @@ store signs them off. I have not invented values for them.
 
 Full-bleed. **Replaces the London Sloane Square window shot.**
 
-Asset required: the Avenues storefront or a room set from either hall, landscape, minimum
-2000 × 1232 to match the existing `cms-single-image` assets.
-Until it exists, the preview ships a marked placeholder. Do not launch with the London image.
+Asset: `TCS_our_stores_pg_1048x800_kuwait.jpg` — the Avenues storefront, already in Shopify Files.
+At 1048 × 800 it is the smallest of the three Kuwait assets; re-export at 2000 × 1232 for a
+full-bleed hero when convenient.
+
+Sections 3 and 5 take `TCS_hp_1920x1080_kuwait.jpg` and
+`TCS_our_stores_individuals_1920x1080_kuwait.jpg`. Confirm which is which visually — the filenames
+do not distinguish them.
 
 ---
 
@@ -93,7 +97,7 @@ Until it exists, the preview ships a marked placeholder. Do not launch with the 
 > Our own collections sit at the centre of the shop — the Iris Lounge Chair, the Arbor Sofa, the
 > Flow Table Lamp among them — drawn in-house by our London studio or with designers we have
 > worked alongside for years, and made by manufacturers who specialise in one thing and do it
-> properly. Around them, the houses we have long admired: Knoll, Vitra, Artemide, Glas Italia.
+> properly. Around them, the houses named on our shopfront: Knoll, Vitra and Glas Italia.
 >
 > This is the part that cannot be found elsewhere in the Gulf.
 
@@ -135,6 +139,9 @@ translation of my English.
 > الوحيد. خلف واجهة من خشب البلوط المصنوعة خصيصاً في المرحلة الأولى، تمتد قاعتان متصلتان على
 > مساحة ٦٢٧ متراً مربعاً من الأثاث والإضاءة وقطع المنزل، مختارة بالمعيار نفسه الذي نتبعه في لندن
 > منذ عام ١٩٧٣.
+
+Your shopfront already sets the name in Arabic above the English. The store is bilingual; the
+About page is not.
 
 Note for the transcreator: "considered design" and "curated living" have no good literal Arabic
 equivalent and should not be forced. The concepts that travel are الإتقان (craft/mastery) and

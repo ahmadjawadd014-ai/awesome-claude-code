@@ -103,6 +103,19 @@
   }
   @media (max-width: 640px) { .band { aspect-ratio: 4 / 3; } }
 
+  /* The real store photography. It loads when this file is opened locally or
+     served from the theme; the artifact sandbox blocks cdn.shopify.com, so the
+     labelled material panel behind it shows there instead. */
+  .band-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .band-img.is-missing { display: none; }
+
   .band-oak {
     background:
       repeating-linear-gradient(94deg,
@@ -126,6 +139,8 @@
   }
 
   .band-spec {
+    position: relative;
+    z-index: 1;
     margin: 0;
     padding: 14px 16px;
     font-family: var(--mono);
@@ -267,11 +282,13 @@
 
 <!-- Hero ---------------------------------------------------------------- -->
 <div class="band band-oak">
+  <img class="band-img"
+       src="https://cdn.shopify.com/s/files/1/0776/1356/4187/files/TCS_our_stores_pg_1048x800_kuwait.jpg?v=1700825612"
+       alt="The Avenues storefront: a custom oak shopfront with the shop name set in Arabic above English, room sets visible through full-height glass.">
   <p class="band-spec">
-    <b>Image 1 of 3 — to be shot</b>
-    The Avenues storefront, custom oak front, exterior or threshold.
-    2000 &times; 1232. Currently standing in with
-    TCS_our_stores_pg_1048x800_kuwait.jpg. Replaces the London Sloane Square window.
+    <b>Image 1 — TCS_our_stores_pg_1048x800_kuwait.jpg</b>
+    The Avenues storefront. Already in your Shopify Files. Replaces the London Sloane Square window.
+    1048 &times; 800, the smallest of the three — worth re-exporting at 2000 &times; 1232 for a full-bleed hero.
   </p>
 </div>
 
@@ -291,10 +308,13 @@
 
 <!-- Heritage ------------------------------------------------------------ -->
 <div class="band band-concrete">
+  <img class="band-img"
+       src="https://cdn.shopify.com/s/files/1/0776/1356/4187/files/TCS_hp_1920x1080_kuwait.jpg?v=1701264798"
+       alt="Inside the Kuwait store: white shelving against a deep blue wall, stacked with coloured glass, ceramics and tableware.">
   <p class="band-spec">
-    <b>Image 2 of 3 — asset exists</b>
-    231123_about_us_2000x1232_terence.jpg — Sir Terence Conran.
-    Keep. The one London image that earns its place.
+    <b>Image 2 — TCS_hp_1920x1080_kuwait.jpg</b>
+    Kuwait interior, 1920 &times; 1080. Replaces the Sir Terence portrait. Check this filename against
+    the other Kuwait interior in Shopify Files — the two are hard to tell apart by name alone.
   </p>
 </div>
 
@@ -339,10 +359,12 @@
 
 <!-- The edit ------------------------------------------------------------- -->
 <div class="band band-ribbed">
+  <img class="band-img"
+       src="https://cdn.shopify.com/s/files/1/0776/1356/4187/files/TCS_our_stores_individuals_1920x1080_kuwait.jpg?v=1701189763"
+       alt="Inside the Kuwait store: a pegboard wall of clocks and hooks above tables of desk objects, lighting and framed pieces.">
   <p class="band-spec">
-    <b>Image 3 of 3 — asset exists</b>
-    231122_about_us_2000x1232_cross_leg_blue.jpg — product.
-    Replace with a Kuwait room set once the shoot happens.
+    <b>Image 3 — TCS_our_stores_individuals_1920x1080_kuwait.jpg</b>
+    Kuwait interior, 1920 &times; 1080. Replaces the London product shot.
   </p>
 </div>
 
@@ -354,7 +376,7 @@
       Our own collections sit at the centre of the shop — the Iris Lounge Chair, the Arbor Sofa,
       the Flow Table Lamp among them — drawn in-house by our London studio or with designers we
       have worked alongside for years, and made by manufacturers who specialise in one thing and
-      do it properly. Around them, the houses we have long admired: Knoll, Vitra, Artemide,
+      do it properly. Around them, the houses named on our shopfront: Knoll, Vitra and
       Glas Italia.
     </p>
     <p>This is the part that cannot be found elsewhere in the Gulf.</p>
@@ -382,8 +404,9 @@
       <li><span class="flag">Confirm</span> the store's own opening hours. The mall runs 08:00–22:00; the store's hours are not in the Shopify record and I have not invented them.</li>
       <li><span class="flag">Confirm</span> whether the customer team answers in Arabic. The <code>ar</code> locale is published on the store, but staffing is not visible from the API.</li>
       <li><span class="flag">Confirm</span> whether in-store design consultation or a trade programme exists. Arcadia leads with exactly this. There is an unpublished <code>professional</code> page on the store, which suggests it was scoped and dropped.</li>
-      <li><span class="flag">Commission</span> Kuwait photography. Every image on the current page is London. The Avenues store is the strongest unused asset you have.</li>
-      <li><span class="flag">Transcreate</span> the Arabic rather than translating it. A draft is in the copy deck, marked not for publication.</li>
+      <li><span class="flag">Check</span> which of the two Kuwait interior files belongs in slot 2 and which in slot 3. Both are 1920&times;1080 and their filenames do not distinguish them.</li>
+      <li><span class="flag">Transcreate</span> the Arabic rather than translating it. Your shopfront already sets the name in Arabic above the English — the physical store is bilingual and the website's About page is not. A draft is in the copy deck, marked not for publication.</li>
+      <li><span class="flag">Decide</span> whether you want Sir Terence's portrait back. All three image slots are now Kuwait, which is the right call for this market, but it means the founder has no face on the page.</li>
     </ul>
 
     <h3>What this fixes</h3>
@@ -394,6 +417,7 @@
       <li>The 2023 anniversary headline "50 Years of The Conran Shop" is retired.</li>
       <li>The disabled block claiming a 1972 founding, which contradicts the live 1973 date, is deleted.</li>
       <li>Kuwait appears on the page — address, floor area, telephone, currency, warehouse, delivery.</li>
+      <li>All three images are now the Kuwait store, drawn from files that were already sitting in your Shopify library. No shoot required.</li>
     </ul>
 
     <p>
@@ -402,3 +426,13 @@
     </p>
   </div>
 </div>
+
+<script>
+  // The store photography is served from cdn.shopify.com, which the artifact sandbox
+  // blocks. Hide any image that fails so the labelled material panel behind it shows
+  // through cleanly rather than leaving a broken-image box.
+  document.querySelectorAll(".band-img").forEach(function (img) {
+    img.addEventListener("error", function () { img.classList.add("is-missing"); });
+    if (img.complete && img.naturalWidth === 0) { img.classList.add("is-missing"); }
+  });
+</script>

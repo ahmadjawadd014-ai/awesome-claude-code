@@ -85,7 +85,24 @@ this forfeits the query.
 consideration at all — no transcreated copy, and copy written with UK idiom
 ("reinventing neighbourhoods", "design conscious following") that translates poorly.
 
-### A9 — No commercial or service content
+### A9 — The Kuwait photography already exists and is not being used (severity: high)
+Three Kuwait store images sit in the store's own Files library, unused on this page:
+
+| File | Size | Subject |
+|---|---|---|
+| `TCS_our_stores_pg_1048x800_kuwait.jpg` | 1048 x 800 | The Avenues storefront, oak front, bilingual sign |
+| `TCS_hp_1920x1080_kuwait.jpg` | 1920 x 1080 | Interior, shelving against the blue wall |
+| `TCS_our_stores_individuals_1920x1080_kuwait.jpg` | 1920 x 1080 | Interior, accessories and pegboard wall |
+
+The first is already used on `/pages/our-stores` as the Kuwait card. The About page carries three
+London images instead. This is not a missing-asset problem, it is an unused-asset problem, and it
+costs nothing but the edit to fix.
+
+The storefront image also settles two things: the physical store signs its name in **Arabic above
+English**, and the window decal names **The Conran Shop, Knoll, Vitra, Glasitalia**. The bilingual
+shopfront makes the untranslated About page harder to defend, not easier.
+
+### A10 — No commercial or service content
 No mention of delivery in Kuwait, the Mina Abd Allah warehouse, assembly, interior design
 or trade service, or the +965 2259 7070 store line. An About page for a furniture retailer
 with a considered-purchase basket is a sales asset; this one asks for nothing.
@@ -115,7 +132,11 @@ Artemide, Glas Italia; own designs include Iris Lounge Chair, Arbor Sofa, Flow T
 
 **Not verified — do not publish without confirmation:** store opening hours, the franchise
 operator's name, whether in-store interior design or trade service is offered, Arabic-speaking
-support staffing.
+support staffing, and which of the two 1920 x 1080 Kuwait interiors is which (their filenames do
+not distinguish them; check visually in Shopify Files).
+
+Artemide appeared in press coverage of the opening but is **not** on the shopfront decal, so the
+rewrite names only Knoll, Vitra and Glas Italia.
 
 ---
 

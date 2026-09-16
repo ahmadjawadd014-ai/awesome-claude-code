@@ -19,6 +19,11 @@ benchmarked against Arcadia and Tanagra.
 | `templates/page.about-us.json` | Drop-in Shopify template, schema-validated |
 | `preview/index.html` | Visual redesign, published as an artifact |
 
+The preview references the store photography on `cdn.shopify.com`. Opened locally or served from
+the theme it shows the real images; inside the published artifact the CDN is blocked by the
+sandbox's content policy, so each slot falls back to a labelled frame naming the asset that goes
+there.
+
 ## Where the content actually lives
 
 The page record `about-us` has an **empty body**. Content comes from `templateSuffix: "about-us"`,
@@ -44,6 +49,10 @@ render, and every `button_style`, `width` and `title_type` a valid schema option
 renders a button `{% if block.settings.cta_link != blank %}`, so **no CTA renders at all** — the
 page is a dead end. `button_style` is also set to `primary`, which is not a valid option, so the
 buttons would render unstyled even once linked.
+
+**Assets.** Three Kuwait store photographs were already in the Shopify Files library, two at
+1920 x 1080, and the About page used none of them — it ran three London images instead. The
+template now points at all three. No shoot needed.
 
 **Positioning.** The page is the UK page, unchanged, on a `.com.kw` domain. Kuwait is not
 mentioned once. Tanagra was founded in Kuwait in 1980 and Arcadia has traded here since 1999 —
