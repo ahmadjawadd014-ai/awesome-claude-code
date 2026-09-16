@@ -63,10 +63,28 @@ sits under "Our Product" — three designer CTAs on a page about the company.
 "Sir Terence Conran", "Our Product", and the disabled duplicate. Valid values are h1–h6;
 only the first should be h1.
 
-### A4 — Invalid HTML in every heading (severity: medium)
-`title` is a `richtext` field, so its stored value is `<p>Sir Terence Conran</p>`, and the
-section wraps it: `<h1><p>Sir Terence Conran</p></h1>`. A block-level `<p>` inside a heading is
-invalid and can affect how the heading is parsed.
+### A4 — Invalid HTML in every heading (severity: medium) — CORRECTED
+`title` is a `richtext` field, so its stored value is `<p>Sir Terence Conran</p>`, and the section
+wraps it: `<h1><p>Sir Terence Conran</p></h1>`. A block-level `<p>` inside a heading is invalid.
+
+**Correction, 16 Sep 2026.** I originally read this as a content-entry mistake. It is not.
+Shopify's `richtext` validator *rejects* a bare string — deploying a title without a wrapper fails
+with:
+
+> Setting 'title' is invalid. All top level nodes must be '&lt;p&gt;', '&lt;ul&gt;', '&lt;ol&gt;'
+> or '&lt;h1&gt;'-'&lt;h6&gt;' tags
+
+So whoever built this page had no choice. The invalid nesting is forced by the theme declaring
+`title` as `richtext` while `cms-text-block.liquid` wraps the output in a heading tag. The
+redesign reproduces it for the same reason.
+
+**The real fix is a theme change, not a content change** — one of:
+- change the `title` setting from `"type": "richtext"` to `"type": "text"` in
+  `sections/cms-text-block.liquid`; or
+- keep `richtext` and strip the wrapper on output: `{{ block.settings.title | strip_html }}`.
+
+Either is a few minutes' work and fixes every page using this section, not just this one. It is
+out of scope for a template swap and needs a developer.
 
 ### A5 — The headline expired three years ago (severity: high)
 "50 Years of The Conran Shop" was the 2023 anniversary line (1973 + 50). It is 2026. The page
